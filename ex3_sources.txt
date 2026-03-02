@@ -1,0 +1,6 @@
+exercise4/client/Main.java
+exercise4/integration/GlobalPayIntegration.java
+exercise4/integration/LegacyPayIntegration.java
+exercise4/core/PaymentService.java
+exercise4/external/GlobalPayService.java
+exercise4/external/LegacyPayService.java

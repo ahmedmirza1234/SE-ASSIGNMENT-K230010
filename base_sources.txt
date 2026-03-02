@@ -1,0 +1,5 @@
+base/client/PaymentClient.java
+base/client/Main.java
+base/integration/LegacyPayIntegration.java
+base/core/PaymentService.java
+base/external/LegacyPayService.java
